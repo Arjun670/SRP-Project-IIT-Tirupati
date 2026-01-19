@@ -1,0 +1,19 @@
+[project]
+name = "fast-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiosqlite>=0.22.0",
+    "aisqlite>=1.1.0",
+    "deep-translator>=1.11.4",
+    "fastapi>=0.124.4",
+    "fastapi-users[sqlalchemy]>=15.0.1",
+    "imagekitio==4.0.0",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.52.2",
+    "streamlit-mic-recorder>=0.0.8",
+    "tensorflow>=2.20.0",
+    "uvicorn[standard]>=0.38.0",
+]
